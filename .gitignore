@@ -151,9 +151,11 @@ activemq-data/
 
 # Environments
 .env
+!.env
 .envrc
 .venv
 env/
+node_modules/
 venv/
 ENV/
 env.bak/
